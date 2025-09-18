@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Ou si l'import ne fonctionne pas, utilisez : */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
