@@ -1,5 +1,6 @@
 <script setup>
 import TheWelcome from '../components/LoginComponent.vue'
+import GameView from './GameView.vue';
 </script>
 
 <template>
